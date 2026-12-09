@@ -1,4 +1,4 @@
-# protocol-sift Multi-Backend Installer, GUI & WSL2 Wizard
+# protocol-sift Multi-Backend Installer
 
 A security-first, hardware-aware multi-backend installer, launcher (`psift`), localhost Web GUI, and Windows WSL2 provisioning wizard for [teamdfir/protocol-sift](https://github.com/teamdfir/protocol-sift) on SANS SIFT workstations.
 
